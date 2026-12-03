@@ -1,0 +1,8 @@
+{
+  "name": "El Contador de Vidas Perdidas",
+  "description": "Plataforma de registro y exposición de incidentes de tránsito causados por buses de transporte público en Quito.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

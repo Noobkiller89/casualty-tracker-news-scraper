@@ -1,0 +1,171 @@
+[
+  {
+    "id": "el-comercio",
+    "nombre": "El Comercio",
+    "url": "elcomercio.com",
+    "tipo": "periodico",
+    "rss_url": "https://www.elcomercio.com/feed/",
+    "activa": true
+  },
+  {
+    "id": "el-universo",
+    "nombre": "El Universo",
+    "url": "eluniverso.com",
+    "tipo": "periodico",
+    "rss_url": "https://www.eluniverso.com/rss",
+    "activa": true
+  },
+  {
+    "id": "la-hora",
+    "nombre": "La Hora",
+    "url": "lahora.com.ec",
+    "tipo": "periodico",
+    "rss_url": "https://www.lahora.com.ec/feed/",
+    "activa": true
+  },
+  {
+    "id": "primicias",
+    "nombre": "Primicias Ecuador",
+    "url": "primicias.ec",
+    "tipo": "periodico",
+    "rss_url": "https://www.primicias.ec/feed/",
+    "activa": true
+  },
+  {
+    "id": "planv",
+    "nombre": "Plan V",
+    "url": "planv.com.ec",
+    "tipo": "periodico",
+    "rss_url": "https://www.planv.com.ec/rss.xml",
+    "activa": true
+  },
+  {
+    "id": "metro-ecuador",
+    "nombre": "Metro Ecuador",
+    "url": "metroecuador.com.ec",
+    "tipo": "periodico",
+    "rss_url": "",
+    "activa": true
+  },
+  {
+    "id": "ecuavisa",
+    "nombre": "Ecuavisa",
+    "url": "ecuavisa.com",
+    "tipo": "periodico",
+    "rss_url": "https://www.ecuavisa.com/rss.xml",
+    "activa": true
+  },
+  {
+    "id": "teleamazonas",
+    "nombre": "Teleamazonas",
+    "url": "teleamazonas.com",
+    "tipo": "periodico",
+    "rss_url": "",
+    "activa": true
+  },
+  {
+    "id": "el-telegrafo",
+    "nombre": "El Telégrafo",
+    "url": "eltelegrafo.com.ec",
+    "tipo": "periodico",
+    "rss_url": "",
+    "activa": true
+  },
+  {
+    "id": "gk-city",
+    "nombre": "GK",
+    "url": "gk.city",
+    "tipo": "periodico",
+    "rss_url": "https://gk.city/feed/",
+    "activa": true
+  },
+  {
+    "id": "nitter-quito-transit",
+    "nombre": "Twitter/X (Nitter) - Quito Tránsito",
+    "tipo": "social_rss",
+    "urls": [
+      "https://nitter.poast.org/search/rss?f=tweets&q=bus+accidente+quito",
+      "https://nitter.poast.org/search/rss?f=tweets&q=atropellado+bus+quito",
+      "https://nitter.poast.org/search/rss?f=tweets&q=choque+bus+quito",
+      "https://nitter.poast.org/search/rss?f=tweets&q=muerto+bus+quito"
+    ],
+    "nitter_instances": [
+      "nitter.poast.org",
+      "nitter.privacydev.net",
+      "nitter.woodland.cafe"
+    ],
+    "activa": true
+  },
+  {
+    "id": "youtube-ecuavisa",
+    "nombre": "YouTube - Ecuavisa Noticias",
+    "tipo": "social_rss",
+    "channel_id": "UCgd1WV2rDjqWJ0LDAs0RtNQ",
+    "url_template": "https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}",
+    "activa": true
+  },
+  {
+    "id": "youtube-teleamazonas",
+    "nombre": "YouTube - Teleamazonas",
+    "tipo": "social_rss",
+    "channel_id": "UCrTNhL_yO3tPTdQ5XgmmWjA",
+    "url_template": "https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}",
+    "activa": true
+  },
+  {
+    "id": "youtube-tc-television",
+    "nombre": "YouTube - TC Televisión",
+    "tipo": "social_rss",
+    "channel_id": "UCcJCTa4PvbOQj50y_HJSxXw",
+    "url_template": "https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}",
+    "activa": true
+  },
+  {
+    "id": "google-news-quito",
+    "nombre": "Google News Ecuador",
+    "tipo": "google_news_rss",
+    "queries": [
+      "accidente bus quito",
+      "muerto bus quito",
+      "choque bus quito",
+      "atropellado bus quito",
+      "siniestro vial quito",
+      "accidente transporte publico quito"
+    ],
+    "activa": true
+  },
+  {
+    "id": "facebook-quito-buses",
+    "nombre": "Facebook - Denuncias Buses Quito",
+    "tipo": "social_search",
+    "domains": ["facebook.com", "m.facebook.com", "web.facebook.com"],
+    "queries": [
+      "bus placa quito accidente",
+      "bus placa quito choque",
+      "cooperativa bus placa quito",
+      "bus quito atropello placa",
+      "denuncia bus quito placa",
+      "bus imprudente quito",
+      "chofer bus quito denuncia",
+      "bus quito accidente muerto",
+      "metrobus trolebus ecovia accidente quito"
+    ],
+    "activa": true
+  },
+  {
+    "id": "tiktok-quito-buses",
+    "nombre": "TikTok - Videos Buses Quito",
+    "tipo": "social_search",
+    "domains": ["tiktok.com", "vm.tiktok.com"],
+    "queries": [
+      "bus placa quito accidente",
+      "bus quito choque",
+      "bus imprudente quito",
+      "denuncia bus quito",
+      "bus atropello quito",
+      "bus quito cooperativa accidente",
+      "bus quito muerto herido"
+    ],
+    "activa": true
+  }
+]

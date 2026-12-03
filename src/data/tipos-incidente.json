@@ -1,0 +1,134 @@
+[
+  {
+    "id": "muerte_siniestro",
+    "label": "Siniestro fatal",
+    "emoji": "🩸",
+    "severidad": "critica",
+    "keywords": [
+      "fallecido", "fallecida", "fallecidos", "muerto", "muertos",
+      "víctima fatal", "víctimas fatales", "persona fallecida",
+      "personas fallecidas", "muerte", "falleció", "fallecieron",
+      "perdió la vida", "perdieron la vida", "deceso", "decesos",
+      "fatalidad", "víctima mortal", "víctimas mortales"
+    ],
+    "peso_gravedad": 10
+  },
+  {
+    "id": "pasarse_rojo",
+    "label": "Semáforo en rojo",
+    "emoji": "🚦",
+    "severidad": "alta",
+    "keywords": [
+      "semáforo en rojo", "luz roja", "se pasó el semáforo",
+      "ignoró el semáforo", "pasó el rojo", "se salto el semáforo",
+      "saltó el semáforo", "no respeto el semáforo", "se paso el rojo"
+    ],
+    "peso_gravedad": 7
+  },
+  {
+    "id": "pasarse_pare",
+    "label": "No respetó el PARE",
+    "emoji": "🛑",
+    "severidad": "alta",
+    "keywords": [
+      "señal de pare", "no respetó el pare", "disco pare",
+      "ignoró el pare", "se paso el pare", "no respeto el pare",
+      "pare en la vía", "pasó el pare", "respetar el pare"
+    ],
+    "peso_gravedad": 7
+  },
+  {
+    "id": "subirse_vereda",
+    "label": "Se subió a la vereda",
+    "emoji": "🏞️",
+    "severidad": "alta",
+    "keywords": [
+      "subió a la vereda", "invadió la acera", "vereda",
+      "invadió la vereda", "se subió a la acera", "acera",
+      "invadió acera", "invadió la banqueta"
+    ],
+    "peso_gravedad": 6
+  },
+  {
+    "id": "dejar_fuera_parada",
+    "label": "Dejó pasajeros fuera de parada",
+    "emoji": "🚏",
+    "severidad": "baja",
+    "keywords": [
+      "fuera de la parada", "bajó a los usuarios en la calle",
+      "no paró en la parada", "se saltó la parada",
+      "dejó pasajeros fuera", "pasajeros en la calle"
+    ],
+    "peso_gravedad": 3
+  },
+  {
+    "id": "dejar_carril_central",
+    "label": "Dejó pasajeros en carril central",
+    "emoji": "⚠️",
+    "severidad": "media",
+    "keywords": [
+      "carril central", "en medio de la vía",
+      "bajó en el carril central", "carril del medio"
+    ],
+    "peso_gravedad": 5
+  },
+  {
+    "id": "exceso_velocidad",
+    "label": "Exceso de velocidad",
+    "emoji": "💨",
+    "severidad": "alta",
+    "keywords": [
+      "exceso de velocidad", "alta velocidad", "exceso de limite",
+      "límite de velocidad", "sobrepasó la velocidad",
+      "velocidad excesiva", "a alta velocidad", "exceso de velocidad"
+    ],
+    "peso_gravedad": 7
+  },
+  {
+    "id": "agresion",
+    "label": "Agresión a pasajeros",
+    "emoji": "👊",
+    "severidad": "alta",
+    "keywords": [
+      "agredió a pasajeros", "agresión a pasajeros",
+      "insultó a pasajeros", "golpeó a pasajeros",
+      "atacó a pasajeros", "agredieron a pasajeros",
+      "conductor agredió", "chofer agredió"
+    ],
+    "peso_gravedad": 8
+  },
+  {
+    "id": "conduccion_peligrosa",
+    "label": "Conducción peligrosa",
+    "emoji": "🏎️",
+    "severidad": "alta",
+    "keywords": [
+      "conducción peligrosa", "conducción temeraria",
+      "conductor imprudente", "maniobra peligrosa",
+      "manejo imprudente", "conducción negligente"
+    ],
+    "peso_gravedad": 6
+  },
+  {
+    "id": "choque",
+    "label": "Choque / Colisión",
+    "emoji": "💥",
+    "severidad": "critica",
+    "keywords": [
+      "choque de bus", "choque de autobús", "colisión de bus",
+      "choque frontal", "impactó contra un bus",
+      "chocó contra", "colisionó con", "embistió",
+      "arrolló", "atropelló", "se estrelló",
+      "choque vehicular", "choque de tránsito"
+    ],
+    "peso_gravedad": 8
+  },
+  {
+    "id": "otra",
+    "label": "Otra infracción",
+    "emoji": "🔍",
+    "severidad": "baja",
+    "keywords": [],
+    "peso_gravedad": 1
+  }
+]

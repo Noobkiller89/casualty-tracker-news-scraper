@@ -1,0 +1,14 @@
+[
+  {
+    "placa": "PCC-1234",
+    "operadora_id": "catar",
+    "ruta": "Norte-Quito",
+    "notas": "Registrada en 2024"
+  },
+  {
+    "placa": "PAB-5678",
+    "operadora_id": "san-francisco",
+    "ruta": "Quito-Cumbayá",
+    "notas": ""
+  }
+]

@@ -1,0 +1,71 @@
+{
+  "entities": {
+    "compania": {
+      "title": "Operadora de Transporte",
+      "description": "Empresa encargada de la unidad de transporte.",
+      "type": "object",
+      "properties": {
+        "nombre": { "type": "string", "description": "Nombre comercial de la operadora" },
+        "nombre_legal": { "type": "string", "description": "RUT o Razón Social" },
+        "logo_url": { "type": "string", "description": "URL del logo de la empresa" },
+        "contador_muertes": { "type": "integer", "description": "Total de fallecidos atribuidos" },
+        "contador_heridos": { "type": "integer", "description": "Total de heridos atribuidos" },
+        "contador_incidentes": { "type": "integer", "description": "Total de incidentes registrados" }
+      },
+      "required": ["nombre"]
+    },
+    "conductor": {
+      "title": "Conductor",
+      "description": "Responsable de la unidad durante el incidente.",
+      "type": "object",
+      "properties": {
+        "nombre": { "type": "string" },
+        "cedula_hash": { "type": "string" },
+        "ultimos_digitos_cedula": { "type": "string" },
+        "contador_muertes": { "type": "integer" },
+        "contador_heridos": { "type": "integer" },
+        "contador_incidentes": { "type": "integer" }
+      }
+    },
+    "incidente": {
+      "title": "Incidente de Tránsito",
+      "description": "Registro central de un suceso fatal o infracción.",
+      "type": "object",
+      "properties": {
+        "fecha_incidente": { "type": "string", "format": "date" },
+        "fecha_registro": { "type": "string", "format": "date-time" },
+        "id_compania": { "type": "string" },
+        "id_conductor": { "type": "string" },
+        "tipo": { "type": "string", "enum": ["muerte_siniestro", "pasarse_rojo", "pasarse_pare", "subirse_vereda", "dejar_fuera_parada", "dejar_carril_central", "exceso_velocidad", "agresion", "otra"] },
+        "placa_bus": { "type": "string" },
+        "ruta": { "type": "string" },
+        "ubicacion": { "type": "string" },
+        "descripcion": { "type": "string" },
+        "num_fallecidos": { "type": "integer" },
+        "num_heridos": { "type": "integer" },
+        "fuente_url": { "type": "string" },
+        "fuente_tipo": { "type": "string", "enum": ["noticia", "formulario", "whatsapp"] },
+        "estado_verificacion": { "type": "string", "enum": ["no_verificado", "verificado", "rechazado"] },
+        "hash_unico": { "type": "string" }
+      },
+      "required": ["fecha_incidente", "tipo", "fuente_url"]
+    },
+    "stats": {
+      "title": "Estadísticas Globales",
+      "description": "Contadores globales del sistema.",
+      "type": "object",
+      "properties": {
+        "total_muertes": { "type": "integer" },
+        "total_heridos": { "type": "integer" },
+        "total_incidentes": { "type": "integer" },
+        "ultima_actualizacion": { "type": "string", "format": "date-time" }
+      }
+    }
+  },
+  "firestore": {
+    "/companias/{companiaId}": { "schema": "compania", "description": "Colección de operadoras" },
+    "/conductores/{conductorId}": { "schema": "conductor", "description": "Colección de choferes" },
+    "/incidentes/{incidenteId}": { "schema": "incidente", "description": "Colección de incidentes" },
+    "/stats/global": { "schema": "stats", "description": "Documento de estadísticas globales" }
+  }
+}

@@ -1,0 +1,121 @@
+[
+  {
+    "id": "catar",
+    "nombre": "Catar",
+    "alias": ["catar","cooperativa catar","coop catar","servicio catar","bus catar","transporte catar","catar quito"],
+    "rutas": ["Norte-Quito","Carcelén","San Antonio de Pichincha"],
+    "color": "#ef4444"
+  },
+  {
+    "id": "san-francisco",
+    "nombre": "San Francisco",
+    "alias": ["san francisco","san fransisco","coop san francisco","cooperativa san francisco","servicio san francisco","san francisco quito"],
+    "rutas": ["Quito-Cumbayá","Tumbaco"],
+    "color": "#f97316"
+  },
+  {
+    "id": "flor-del-valle",
+    "nombre": "Flor del Valle",
+    "alias": ["flor del valle","flor del valle","coop flor del valle","cooperativa flor del valle","flor valle quito"],
+    "rutas": ["Los Chillos","Valle de Los Chillos"],
+    "color": "#eab308"
+  },
+  {
+    "id": "paquisha",
+    "nombre": "Paquisha",
+    "alias": ["paquisha","coop paquisha","cooperativa paquisha","servicio paquisha","paquisha quito"],
+    "rutas": ["Quito-Sangolquí"],
+    "color": "#22c55e"
+  },
+  {
+    "id": "transplaneta",
+    "nombre": "Transplaneta",
+    "alias": ["transplaneta","coop transplaneta","cooperativa transplaneta","servicio transplaneta","transplaneta quito"],
+    "rutas": ["Quito-Cayambe"],
+    "color": "#06b6d4"
+  },
+  {
+    "id": "setramas",
+    "nombre": "Setramas",
+    "alias": ["setramas","setram","coop setramas","cooperativa setramas","setramas quito","setram"],
+    "rutas": ["Quito-Pifo"],
+    "color": "#3b82f6"
+  },
+  {
+    "id": "alborada",
+    "nombre": "Alborada",
+    "alias": ["alborada","coop alborada","cooperativa alborada","servicio alborada","alborada quito"],
+    "rutas": ["Quito-Puembo"],
+    "color": "#8b5cf6"
+  },
+  {
+    "id": "pichincha",
+    "nombre": "Pichincha",
+    "alias": ["pichincha","coop pichincha","cooperativa pichincha","servicio pichincha","pichincha quito"],
+    "rutas": ["Quito-Lloa","Quito-Mindo"],
+    "color": "#ec4899"
+  },
+  {
+    "id": "reino-de-quito",
+    "nombre": "Reino de Quito",
+    "alias": ["reino de quito","coop reino de quito","servicio reino de quito","reino quito"],
+    "rutas": ["Quito-Machachi"],
+    "color": "#f43f5e"
+  },
+  {
+    "id": "transhemisferica",
+    "nombre": "Transhemisférica",
+    "alias": ["transhemisferica","transhemisférica","coop transhemisferica","servicio transhemisferica","transhemisferica quito"],
+    "rutas": ["Quito-Alóag"],
+    "color": "#14b8a6"
+  },
+  {
+    "id": "latina",
+    "nombre": "Latina",
+    "alias": ["latina","coop latina","cooperativa latina","transporte latina","latina quito"],
+    "rutas": ["Quito-Santo Domingo"],
+    "color": "#f97316"
+  },
+  {
+    "id": "ecodor",
+    "nombre": "Ecodor",
+    "alias": ["ecodor","coop ecodor","cooperativa ecodor","servicio ecodor","ecodor quito"],
+    "rutas": ["Quito-Esmeraldas"],
+    "color": "#84cc16"
+  },
+  {
+    "id": "guadalajara",
+    "nombre": "Guadalajara",
+    "alias": ["guadalajara","coop guadalajara","cooperativa guadalajara","guadalajara quito"],
+    "rutas": ["Quito-Guayaquil"],
+    "color": "#a855f7"
+  },
+  {
+    "id": "trolebus",
+    "nombre": "Trolebús",
+    "alias": ["trolebus","trolebús","trole","trolebus quito","trole quito","trolebús quito"],
+    "rutas": ["Norte-Sur Quito"],
+    "color": "#ef4444"
+  },
+  {
+    "id": "ecovia",
+    "nombre": "Ecovía",
+    "alias": ["ecovia","ecovía","ecovia quito"],
+    "rutas": ["Norte-Sur Quito"],
+    "color": "#22c55e"
+  },
+  {
+    "id": "metrobus",
+    "nombre": "Metrobús",
+    "alias": ["metrobus","metrobús","metro bus","metrobus quito","metrobús quito","metrodbus"],
+    "rutas": ["Norte-Sur Quito"],
+    "color": "#3b82f6"
+  },
+  {
+    "id": "no-identificada",
+    "nombre": "Bus No Identificado",
+    "alias": ["bus","autobús","autobus","bus de transporte","transporte público","transporte publico","cooperativa","coop","cooperativa de transporte","servicio de transporte","transporte interprovincial","transporte urbano","imprudencia","manejo","conductor"],
+    "rutas": [],
+    "color": "#71717a"
+  }
+]
